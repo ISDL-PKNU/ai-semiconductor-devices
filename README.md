@@ -13,6 +13,10 @@ Maintained by the Intelligent Semiconductor Device Laboratory
 
 The publication entries below cover the [Danyoung Cha Google Scholar profile](https://scholar.google.co.kr/citations?hl=ko&user=RJwStKkAAAAJ): 17 journal articles, 10 conference papers, and one U.S. patent application publication. Journal and conference papers are listed once by primary topic. A proceedings link is provided when the record does not list a DOI.
 
+The collection contains **100 papers**: 27 journal and conference papers listed below and 73 papers in the [external reading list](EXTERNAL-PAPERS.md). The U.S. patent application publication is listed separately and is not counted.
+
+Visit the lab’s [Research Resources page](https://www.cha-laboratory.com/research-resources).
+
 ## Table of Contents
 
 - [Research Keywords](#research-keywords)
