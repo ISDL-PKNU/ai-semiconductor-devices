@@ -13,6 +13,7 @@ Maintained by the Intelligent Semiconductor Device Laboratory
 
 ## Table of Contents
 
+- [Research Keywords](#research-keywords)
 - [Synaptic Devices](#1-synaptic-devices)
 - [Emerging Memory Devices](#2-emerging-memory-devices)
 - [Oxide Semiconductor Devices](#3-oxide-semiconductor-devices)
@@ -23,6 +24,58 @@ Maintained by the Intelligent Semiconductor Device Laboratory
 - [3D Integration](#8-3d-integration)
 - [AI Hardware](#9-ai-hardware)
 - [About ISDL](#about-isdl)
+
+## Research Keywords
+
+### Ultra-Low-Power Semiconductor Devices
+Ultra-low-power synaptic devices, low-power operation,
+subthreshold operation, low-voltage operation,
+sub-pW operation, and energy-efficient computing.
+
+### Synaptic Devices and Transistors
+Artificial synapses, synaptic thin-film transistors,
+synaptic pass transistors (SPTs), inverted SPTs,
+synaptic plasticity, and analog conductance modulation.
+
+### Synaptic Weight-Update Characteristics
+Potentiation, depression, weight-update linearity,
+nonlinearity, dynamic range, conductance states,
+and programming energy.
+
+### Oxide Semiconductor Devices
+Amorphous oxide semiconductors, IGZO, ZnO,
+Hf-ZnO, Zr-ZnO, and oxide thin-film transistors.
+
+### Charge-Trapping Mechanisms
+Charge-trap layers, high-k dielectrics,
+charge trapping and de-trapping, interface traps,
+and defect engineering.
+
+### Retention and Reliability
+Charge retention, retention time, endurance,
+device reliability, and threshold voltage stability.
+
+### Pulse Engineering
+Programming pulse width, programming pulse amplitude,
+pulse frequency, read voltage, and pulse optimization.
+
+### Semiconductor Device Physics and Modeling
+Subthreshold swing, threshold voltage, carrier transport,
+oxygen vacancies, compact modeling, and TCAD simulation.
+
+### Neuromorphic Computing and AI Hardware
+Hardware neural networks, synaptic arrays,
+crossbar arrays, in-memory computing,
+CrossSim, and energy-efficient AI hardware.
+
+### Emerging Memory and Advanced Integration
+Volatile and nonvolatile memory, ferroelectric devices,
+memristors, low-temperature processing,
+atomic layer deposition, and monolithic 3D integration.
+
+### Intelligent Sensors
+Bio-inspired sensors, artificial sensory systems,
+sensory computing, and neuromorphic sensors.
 
 ## 1. Synaptic Devices
 
