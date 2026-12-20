@@ -4,7 +4,7 @@ This reading list contains **73 papers by other research groups**. Together with
 
 Papers were selected for relevance to AI semiconductor devices, scientific significance, and coverage of recent developments, not citation counts alone. The list includes 40 papers published from 2021 to 2025. Each paper is listed once under its primary topic. A paper’s title links to its DOI.
 
-[Repository README](README.md) · [ISDL Research Resources](https://www.cha-laboratory.com/research-resources)
+[Repository README](README.md) · [ISDL Members page](https://www.cha-laboratory.com/members)
 
 ## Contents
 
