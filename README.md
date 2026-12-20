@@ -15,7 +15,7 @@ The publication entries below cover the [Danyoung Cha Google Scholar profile](ht
 
 The collection contains **100 papers**: 27 journal and conference papers listed below and 73 papers in the [external reading list](EXTERNAL-PAPERS.md). The U.S. patent application publication is listed separately and is not counted.
 
-Visit the lab’s [Research Resources page](https://www.cha-laboratory.com/research-resources).
+Visit the lab’s [Members page](https://www.cha-laboratory.com/members).
 
 ## Table of Contents
 
