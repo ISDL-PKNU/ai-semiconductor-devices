@@ -17,8 +17,22 @@ The collection contains **100 papers**: 27 journal and conference papers listed 
 
 Visit the lab’s [Members page](https://www.cha-laboratory.com/members).
 
+**[Browse publications](https://isdl-pknu.github.io/ai-semiconductor-devices/)** · [External reading list](EXTERNAL-PAPERS.md)
+
+## Start Here
+
+Follow this three-paper path if you are new to low-power oxide synaptic transistors:
+
+1. **Choose an operating region.** [Cha et al. (2022)](https://doi.org/10.1038/s41598-022-26123-z) compares above-threshold and subthreshold operation in amorphous IGZO TFTs. Start here to see how the read operating region affects weight-update linearity and dynamic range.
+2. **Balance programming and retention.** [Cha et al. (2025)](https://doi.org/10.1038/s41598-025-22958-4) varies pulse width in Hf-ZnO TFTs to connect programming speed to charge retention. The paper reports device measurements and separately evaluates crossbar classification in simulation.
+3. **Vary pulse frequency.** [Cha et al. (2026)](https://doi.org/10.1109/ACCESS.2026.3665692) studies how programming-pulse frequency affects the synaptic response of amorphous IGZO TFTs with defective gate oxides.
+
+For experimental conditions and the limits of cross-paper comparisons, see [Selected Synaptic TFT Comparisons](#selected-synaptic-tft-comparisons).
+
 ## Table of Contents
 
+- [Start Here](#start-here)
+- [Selected Synaptic TFT Comparisons](#selected-synaptic-tft-comparisons)
 - [Research Keywords](#research-keywords)
 - [Synaptic Devices](#1-synaptic-devices)
 - [Emerging Memory Devices](#2-emerging-memory-devices)
@@ -31,6 +45,20 @@ Visit the lab’s [Members page](https://www.cha-laboratory.com/members).
 - [AI Hardware](#9-ai-hardware)
 - [Patent Application Publication](#patent-application-publication)
 - [About ISDL](#about-isdl)
+
+## Selected Synaptic TFT Comparisons
+
+Selected conditions from five studies, not a performance ranking. Pulse **height** is relative to the read bias; an **absolute gate voltage** is labeled separately. D/F means depression/facilitation. Recovery time constants and effective retention times are different quantities, so they should not be directly ranked. **NV** means no numerical value was verified for this table; it does not mean the paper omitted it.
+
+| Study | Device / variable | Selected programming conditions | Weight-update result | Retention or recovery | Energy per update |
+| --- | --- | --- | --- | --- | --- |
+| [Cha et al. (2022)](https://doi.org/10.1038/s41598-022-26123-z) | Amorphous IGZO TFT; read operating region | +5/−10 V relative to read (D/F); 3.08/37.76 s (D/F); 50% duty; read gate bias 3.5 V above threshold or 1.8 V below threshold | More linear updates and a higher dynamic ratio below threshold | NV | NV |
+| [Cha et al. (2025), Scientific Reports](https://doi.org/10.1038/s41598-025-22958-4) | Subthreshold Hf-ZnO TFT; pulse width | Depression: +6.1 V absolute gate voltage, 1.1 V read bias; widths 1.5, 3 and 6 s; 50% duty | Depression programming speed increased with pulse width; numerical nonlinearity NV | Reported effective depression retention: 33.1 s at 1.5 s width; 10⁶ s at 6 s width | NV |
+| [Cha et al. (2025), ACS Applied Electronic Materials](https://doi.org/10.1021/acsaelm.4c01884) | Hf-ZnO channel TFT; pulse height | +3, +5 and +7 V relative to read for the positive pulses; width 2 s; 50% duty | Higher pulse height increased programming speed; numerical nonlinearity NV | Reported effective retention: 2.6 × 10⁶ s at +3 V; 1.3 × 10³ s at +7 V | NV |
+| [Ko et al. (2026)](https://doi.org/10.1038/s41598-026-44949-9) | Charge-trapping IGZO TFT; pulse width | ±5 V relative to 1.3 V read bias; widths 1.5, 3 and 6 s; 50% duty; 64, 32 and 16 pulses, respectively | Dynamic ratios 6.1, 18.5 and 3.6, respectively; these are not nonlinearity values | Fitted read-recovery time constants: 130, 440 and 60 s, respectively | NV |
+| [Cha et al. (2026), IEEE Access](https://doi.org/10.1109/ACCESS.2026.3665692) | Amorphous IGZO TFT with a defective gate oxide; pulse frequency | Frequency was varied; numerical settings NV | Numerical results NV | NV | NV |
+
+When adding energy values, label the measurement or estimation method and whether the value includes only the device or also peripheral circuits. Do not compare energy per programming pulse with average operating power.
 
 ## Research Keywords
 
